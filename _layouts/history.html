@@ -1,7 +1,19 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en" data-preview-locked><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>{{ page.title | default: site.title | escape }}</title>
-<link rel="stylesheet" href="{{ '/reader/coauthors.css' | relative_url }}"><script defer src="{{ '/reader/coauthors.js' | relative_url }}"></script></head>
+<link rel="stylesheet" href="{{ '/reader/coauthors.css' | relative_url }}"><script defer src="{{ '/reader/coauthors.js' | relative_url }}"></script>
+<link rel="stylesheet" href="{{ '/reader/preview.css' | relative_url }}">
+<script defer src="{{ '/reader/preview.js' | relative_url }}"></script></head>
 <body>
+<section id="preview-gate" aria-labelledby="preview-title">
+  <form>
+    <h1 id="preview-title">Biamonte Collected Works</h1>
+    <label for="preview-password">Preview password</label>
+    <input id="preview-password" type="password" autocomplete="current-password" required>
+    <button type="submit">Open history</button>
+    <p role="status"></p>
+    <noscript>Enable JavaScript to open the preview.</noscript>
+  </form>
+</section>
 {{ content }}
 </body></html>

@@ -1,0 +1,62 @@
+html[data-preview-locked] body > :not(#preview-gate) {
+  display: none !important;
+}
+
+#preview-gate[hidden] {
+  display: none;
+}
+
+#preview-gate {
+  display: grid;
+  min-height: 100vh;
+  min-height: 100dvh;
+  place-items: center;
+  padding: 1.25rem;
+}
+
+#preview-gate form {
+  width: min(100%, 26rem);
+  padding: clamp(1.25rem, 5vw, 2rem);
+  border: 1px solid var(--line);
+  border-radius: .4rem;
+}
+
+#preview-gate h1 {
+  margin-bottom: 1.15rem;
+  font-size: clamp(1.7rem, 6vw, 2.25rem);
+  line-height: 1.15;
+  letter-spacing: -.035em;
+}
+
+#preview-gate label, #preview-gate input {
+  display: block;
+}
+
+#preview-gate input, #preview-gate button {
+  padding: .55rem .65rem;
+  font: inherit;
+  border: 1px solid var(--line);
+  border-radius: .25rem;
+}
+
+#preview-gate input {
+  width: 100%;
+  margin: .25rem 0 .85rem;
+  background: var(--page);
+  color: var(--ink);
+}
+
+#preview-gate button {
+  color: var(--page);
+  background: var(--ink);
+  cursor: pointer;
+}
+
+#preview-gate [role=status] {
+  color: var(--muted);
+  margin: .6rem 0 0;
+}
+
+#preview-gate [role=status]:empty {
+  display: none;
+}
