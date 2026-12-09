@@ -1,0 +1,8 @@
+title: Biamonte Collected Works
+description: Jacob Biamonte’s research history and published papers.
+encoding: utf-8
+baseurl: ""
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
