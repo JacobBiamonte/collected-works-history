@@ -96,11 +96,13 @@ h2 { font-size: clamp(1.7rem,4vw,2.7rem); line-height: 1.12; letter-spacing: -.0
   margin-inline: auto; overflow: hidden; }
 .photo-thumbnail .rasetti-portrait > img { position: absolute; width: 181.82%; height: auto; max-width: none;
   top: -18.18%; left: -46.21%; }
-.photo-card figcaption,.profile-note { color: var(--muted); font-size: .78rem; line-height: 1.3; }
-.photo-card figcaption { margin-top: .26rem; }
-.photo-credit summary,.profile-note summary { cursor: pointer; }
-.photo-credit p,.profile-note p { margin: .3rem 0 0; }
-.profile-note { margin-top: .3rem; }
+.photo-card figcaption { margin-top: .26rem; color: var(--muted); font-size: .78rem; line-height: 1.3; }
+.photo-credit summary { cursor: pointer; padding-block: .18rem; }
+.photo-credit p { margin: .38rem 0 0; }
+.photo-credit .profile-copy { max-inline-size: 34ch; line-height: 1.48; }
+.photo-credit .photo-source { margin-top: .48rem; }
+.profile-card:has(.photo-credit[open]) { grid-column: 1 / -1; padding: .45rem; }
+.profile-card:has(.photo-credit[open]) .photo-thumbnail { max-inline-size: 6.2rem; }
 .citations { color: var(--muted); font-size: .78em; white-space: nowrap; }
 .citations a { font-variant-numeric: tabular-nums; }
 .honors { display: flex; flex-wrap: wrap; flex-basis: 100%; gap: .2rem .8rem; list-style: none; padding: 0; margin: 0; }
